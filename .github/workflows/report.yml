@@ -28,7 +28,7 @@ jobs:
           report_files: |
             eslint_report.json
       - name: Report lint result
-        uses: MeilCli/common-lint-reporter@102a0a12ecb52c4504a585cb865af2171c94a15f # v2.0.18
+        uses: MeilCli/common-lint-reporter@b18529a1b53aea6f13a126b77c6dda50359e4216 # v2.0.19
         with:
           report_type: 'check_run'
           report_name: 'Lint Report'
