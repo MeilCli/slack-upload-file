@@ -37,7 +37,7 @@ jobs:
       - run: pnpm install
       - run: pnpm run build
       - run: pnpm run pack
-      - uses: MeilCli/bump-release-action@73cad1d108e72186be141c2489b6a503ddda4797 # v3.0.16
+      - uses: MeilCli/bump-release-action@64d4f5598baa33951be8ffaa2ae9d0f5640aeed4 # v3.0.17
         with:
           config_path: '.github/bump.yml'
           bump: ${{ github.event.inputs.bump }}
